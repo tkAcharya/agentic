@@ -1,0 +1,72 @@
+[
+  {
+    "key": "goal_1_step0_calculator",
+    "value": "16.0",
+    "kind": "tool_outcome",
+    "tags": [
+      "calculator",
+      "goal_1"
+    ],
+    "timestamp": "2026-05-22T18:57:42.942486"
+  },
+  {
+    "key": "goal_2_step0_calculator",
+    "value": "48.0",
+    "kind": "tool_outcome",
+    "tags": [
+      "calculator",
+      "goal_2"
+    ],
+    "timestamp": "2026-05-22T18:57:44.902015"
+  },
+  {
+    "key": "goal_1_step0_wikipedia_fetch",
+    "value": "Error fetching Wikipedia article for 'Claude Shannon': Expecting value: line 1 column 1 (char 0)",
+    "kind": "tool_outcome",
+    "tags": [
+      "wikipedia_fetch",
+      "goal_1"
+    ],
+    "timestamp": "2026-05-22T18:57:54.160479"
+  },
+  {
+    "key": "goal_1_step1_web_search",
+    "value": "{\"query\": \"Claude Shannon\", \"results\": [], \"message\": \"No results found\"}",
+    "kind": "tool_outcome",
+    "tags": [
+      "web_search",
+      "goal_1"
+    ],
+    "timestamp": "2026-05-22T18:57:56.270876"
+  },
+  {
+    "key": "goal_1_step2_wikipedia_fetch",
+    "value": "Error fetching Wikipedia article for 'Claude Shannon': Expecting value: line 1 column 1 (char 0)",
+    "kind": "tool_outcome",
+    "tags": [
+      "wikipedia_fetch",
+      "goal_1"
+    ],
+    "timestamp": "2026-05-22T18:57:58.114406"
+  },
+  {
+    "key": "goal_1_step3_calculator",
+    "value": "2",
+    "kind": "tool_outcome",
+    "tags": [
+      "calculator",
+      "goal_1"
+    ],
+    "timestamp": "2026-05-22T18:57:59.249629"
+  },
+  {
+    "key": "goal_1_step4_wikipedia_fetch",
+    "value": "[artifact:e401726d8e27]",
+    "kind": "tool_outcome",
+    "tags": [
+      "wikipedia_fetch",
+      "goal_1"
+    ],
+    "timestamp": "2026-05-22T18:58:02.855172"
+  }
+]
